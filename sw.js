@@ -1,7 +1,7 @@
 /* Service worker: the whole app is precached so it opens and works with no signal.
    The version and the list of files below are filled in at build time (see vite.config.js). */
-const VERSION = "4e50ccbec72d";
-const PRECACHE = ["./","assets/index-CqW-oKcq.js","assets/index-uFMbHutZ.css","assets/rubik-hebrew-wght-normal-BIkpbuMU.woff2","assets/rubik-latin-ext-wght-normal-OacczzuJ.woff2","assets/rubik-latin-wght-normal-CnQIisVs.woff2","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","index.html","manifest.webmanifest"];
+const VERSION = "b366933d3dc9";
+const PRECACHE = ["./","assets/index-BAu5mEX4.js","assets/index-BS9e4baZ.css","assets/rubik-hebrew-wght-normal-BIkpbuMU.woff2","assets/rubik-latin-ext-wght-normal-OacczzuJ.woff2","assets/rubik-latin-wght-normal-CnQIisVs.woff2","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","icons/maskable.svg","index.html","manifest.webmanifest"];
 const CACHE = `gym-${VERSION}`;
 // Static files only, so the Vary header (some servers send "Vary: Origin") must not cause misses offline.
 const MATCH = { ignoreSearch: true, ignoreVary: true };
